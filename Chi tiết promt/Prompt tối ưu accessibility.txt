@@ -1,0 +1,18 @@
+Hãy review kiến trúc UI frontend ecommerce thời trang này dưới góc nhìn accessibility.
+
+Yêu cầu:
+- đề xuất chuẩn semantic HTML
+- keyboard navigation
+- focus states
+- form accessibility
+- button/input labeling
+- color contrast lưu ý
+- screen reader support cơ bản
+
+Sau đó áp dụng cải tiến accessibility vào các component chính:
+- Header
+- Navigation
+- ProductCard
+- FilterPanel
+- Auth form
+- Cart item

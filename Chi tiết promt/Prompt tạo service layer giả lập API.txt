@@ -1,0 +1,19 @@
+Hãy tạo service layer frontend cho website bán quần áo, hiện tại dùng mock data nhưng cấu trúc giống như chuẩn bị tích hợp API thật.
+
+Yêu cầu:
+- tách services theo domain
+- product.service
+- category.service
+- cart.service
+- user.service
+- order.service
+- async function rõ ràng
+- mapping data hợp lý
+- chuẩn bị tốt cho việc thay mock bằng API sau này
+- không trộn mock data vào UI layer
+
+Hãy tạo:
+- cấu trúc file
+- service functions
+- types response cơ bản
+- ví dụ cách page/component gọi service

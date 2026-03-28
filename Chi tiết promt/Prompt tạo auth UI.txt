@@ -1,0 +1,15 @@
+Hãy tạo giao diện Auth cho website bán quần áo gồm:
+- Login
+- Register
+- Forgot password
+
+Yêu cầu:
+- UI hiện đại, tối giản
+- reusable form components
+- validation rõ ràng
+- responsive tốt
+- phù hợp brand thời trang
+- production-ready
+- code sạch và nhất quán với toàn dự án
+
+Hãy tạo cấu trúc file và code đầy đủ cho các trang cùng shared auth components.

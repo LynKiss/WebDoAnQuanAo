@@ -1,0 +1,32 @@
+Hãy tạo bộ reusable UI components cho dự án frontend ecommerce bán quần áo.
+
+Bao gồm:
+- Button
+- Input
+- Select
+- Checkbox
+- RadioGroup
+- Badge
+- Modal
+- Drawer
+- Tabs
+- Breadcrumb
+- Pagination
+- SectionHeading
+- PriceDisplay
+- QuantitySelector
+- EmptyState
+
+Yêu cầu:
+- code sạch
+- variant rõ ràng
+- TypeScript tốt
+- Tailwind class có tổ chức
+- dễ tái sử dụng
+- accessible
+- production-ready
+
+Mỗi component:
+- có props type rõ ràng
+- có variant nếu hợp lý
+- có ví dụ usage ngắn

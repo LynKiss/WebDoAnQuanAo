@@ -1,0 +1,23 @@
+Hãy phân tích website tham chiếu theo góc nhìn frontend ecommerce thực tế.
+
+Tập trung vào:
+- information architecture
+- navigation structure
+- homepage composition
+- visual hierarchy
+- CTA placement
+- category entry points
+- product card strategy
+- promotion/banner strategy
+- trust-building sections
+- footer structure
+- mobile adaptation strategy
+
+Từ đó rút ra:
+1. những điểm mạnh cần học
+2. những nguyên tắc nên áp dụng vào dự án mới
+3. những điểm không nên copy máy móc
+4. danh sách module frontend cần xây để đạt trải nghiệm tương tự nhưng sạch hơn, hiện đại hơn, maintainable hơn
+
+Không phân tích theo hướng marketing chung chung.
+Phải phân tích như một senior frontend engineer đang chuẩn bị dựng lại codebase chuyên nghiệp.

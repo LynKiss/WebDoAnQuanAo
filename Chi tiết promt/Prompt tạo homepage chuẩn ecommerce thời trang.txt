@@ -1,0 +1,29 @@
+Hãy tạo trang homepage cho website bán quần áo theo phong cách hiện đại, chuyên nghiệp, phù hợp ecommerce thực tế.
+
+Cần các section:
+- Hero banner
+- Featured categories
+- New arrivals
+- Best sellers
+- Promotional banner
+- Trending collection
+- Brand values / benefits
+- Newsletter signup
+
+Yêu cầu:
+- chia component rõ ràng theo section
+- dùng mock data riêng
+- responsive hoàn chỉnh
+- UI cao cấp, sạch
+- ưu tiên tái sử dụng component
+- dùng Next.js Image đúng cách
+- semantic tốt
+- code production-ready
+
+Hãy tạo:
+- cấu trúc file
+- code đầy đủ
+- mock data
+- types cần thiết
+- reusable section title component
+- reusable product card nếu cần

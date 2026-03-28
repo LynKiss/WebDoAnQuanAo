@@ -1,0 +1,29 @@
+Hãy tạo ProductCard cho website bán quần áo theo hướng tối ưu mua hàng giống ecommerce thực chiến.
+
+Yêu cầu:
+- ảnh sản phẩm lớn, rõ
+- tên sản phẩm
+- giá hiện tại
+- giá gốc nếu có giảm giá
+- phần trăm giảm giá nếu có
+- badge như: Mới, Bán chạy, Sale
+- quick add button hoặc quick action hợp lý
+- hiển thị biến thể màu nếu phù hợp
+- hover effect tinh tế, không phô trương
+- responsive tốt
+- accessibility tốt
+- ưu tiên conversion
+
+Yêu cầu code:
+- TypeScript đầy đủ
+- props rõ ràng
+- tách PriceDisplay nếu cần
+- tách ProductBadge nếu cần
+- logic hiển thị giá và badge không viết rối trong JSX
+- xử lý fallback khi thiếu dữ liệu
+
+Hãy tạo:
+- file component
+- file types liên quan
+- helper format currency
+- ví dụ sử dụng trong product grid

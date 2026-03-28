@@ -1,0 +1,39 @@
+Hãy tạo homepage cho website bán quần áo theo hướng ecommerce thực chiến, tham chiếu phong cách tổ chức nội dung giống các site như Coolmate:
+
+Mục tiêu:
+- người dùng vào là thấy ngay campaign chính
+- sau đó có nhiều lối đi nhanh vào category / collection / best seller / new arrivals
+- ưu tiên dẫn đến mua hàng nhanh
+- bố cục rõ ràng, không cầu kỳ quá mức
+- dễ mở rộng cho các campaign theo mùa
+
+Homepage cần các section:
+1. Announcement bar
+2. Hero campaign slider hoặc hero banner chính
+3. Quick category entry section
+4. Collection highlight banners
+5. Best sellers
+6. New arrivals
+7. Promotion strip / campaign cards
+8. Featured categories
+9. Brand benefits / service promises
+10. Customer support / trust signals
+11. Newsletter
+12. Footer đầy đủ
+
+Yêu cầu:
+- mỗi section là một component riêng
+- mock data riêng cho banners, categories, products, trust items
+- responsive hoàn chỉnh
+- semantic HTML tốt
+- dùng Next.js Image đúng cách
+- code production-ready
+- không nhồi tất cả vào một page file
+
+Hãy tạo:
+- cấu trúc file
+- code đầy đủ từng file
+- types và mock data liên quan
+- reusable section heading
+- reusable campaign banner card
+- reusable product card

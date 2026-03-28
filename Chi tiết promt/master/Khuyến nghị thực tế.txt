@@ -1,0 +1,14 @@
+
+
+Hãy ưu tiên kiến trúc thực tế của dự án doanh nghiệp nhỏ đến vừa.
+Không làm theo kiểu tutorial.
+Không viết code ngắn gọn bằng mọi giá.
+Ưu tiên sự rõ ràng, khả năng bảo trì, và cấu trúc tốt hơn là “ít dòng”.
+
+và 
+
+Nếu một component trở nên quá dài, hãy chủ động tách thành subcomponents hợp lý.
+Nếu logic UI và business logic bị trộn, hãy tách chúng ra.
+Nếu dữ liệu giả được dùng, hãy tổ chức như sẵn sàng thay bằng API thật.
+
+

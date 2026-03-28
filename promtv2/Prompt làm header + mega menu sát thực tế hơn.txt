@@ -1,0 +1,31 @@
+Hãy tạo Header và Navigation cho website bán quần áo theo hướng ecommerce thực chiến.
+
+Yêu cầu:
+- top announcement bar cho campaign
+- main header có logo, menu chính, search trigger, account, wishlist, cart
+- desktop có mega menu nhiều tầng nhưng vẫn dễ đọc
+- mobile có slide-out navigation rõ ràng
+- sticky header hợp lý
+- hỗ trợ nhiều nhóm danh mục lớn như:
+  - Nam
+  - Nữ
+  - Thể thao
+  - Phụ kiện
+  - Bộ sưu tập / Campaign
+- mỗi nhóm có subcategories rõ ràng
+- cấu trúc dữ liệu navigation phải tách khỏi UI
+- accessibility tốt
+- keyboard navigation cơ bản tốt
+- code dễ maintain
+
+Hãy tạo:
+- navigation data model
+- mock navigation data
+- AnnouncementBar
+- Header
+- DesktopMegaMenu
+- MobileNavigationDrawer
+- SearchTrigger
+- CartTrigger
+- AccountTrigger
+- code đầy đủ từng file

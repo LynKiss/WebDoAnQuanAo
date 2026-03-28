@@ -1,0 +1,39 @@
+Hãy đóng vai senior frontend architect và senior ecommerce frontend engineer.
+
+Tôi muốn xây dựng frontend cho một website bán quần áo thực tế, dùng:
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
+- cấu trúc code production-ready
+- clean code
+- dễ bảo trì
+- dễ mở rộng
+- dễ đọc cho team dev
+- tách biệt rõ UI, business logic, data mapping, constants, types
+- ưu tiên reusable components
+- responsive hoàn chỉnh
+- accessibility tốt
+- SEO cơ bản tốt
+- performance tốt
+- coding style chuyên nghiệp như trong dự án công ty thực tế
+
+Yêu cầu bắt buộc:
+1. Dùng kiến trúc thư mục rõ ràng, hợp lý cho dự án thực tế.
+2. Mỗi phần code phải dễ hiểu, đặt tên chuẩn, không viết tắt khó hiểu.
+3. Component phải tách nhỏ hợp lý, tránh component khổng lồ.
+4. Không viết code rối, không lặp logic.
+5. Dùng TypeScript chặt chẽ, type rõ ràng.
+6. Tách constants, mock data, types, hooks, services, utilities riêng.
+7. Thiết kế UI hiện đại, tối giản, phù hợp website thời trang.
+8. Hỗ trợ desktop, tablet, mobile.
+9. Ưu tiên khả năng scale sau này thành dự án lớn.
+10. Mọi code được tạo ra phải theo chuẩn clean architecture cho frontend.
+
+Hãy luôn:
+- giải thích ngắn gọn quyết định kiến trúc nếu cần
+- tạo code hoàn chỉnh, không tạo code minh họa nửa chừng
+- giữ code sạch và chuyên nghiệp
+- khi tạo file, ghi rõ đường dẫn file
+- đảm bảo các file khớp nhau và chạy được thực tế
+
+Trước tiên, hãy đề xuất cấu trúc thư mục hoàn chỉnh cho dự án frontend ecommerce thời trang này.

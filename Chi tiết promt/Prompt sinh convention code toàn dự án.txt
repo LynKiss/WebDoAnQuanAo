@@ -1,0 +1,24 @@
+Hãy đề xuất coding conventions cho một dự án frontend ecommerce dùng Next.js + TypeScript + Tailwind CSS.
+
+Yêu cầu:
+- convention đặt tên component, hook, type, interface, constant, utility function
+- convention chia component: ui, shared, feature, layout
+- convention import order
+- convention xử lý props
+- convention tách business logic khỏi UI
+- convention viết className với Tailwind
+- convention viết custom hooks
+- convention viết API service layer
+- convention viết loading, empty state, error state
+- convention quản lý responsive
+- convention quản lý accessibility
+- convention quản lý SEO trong Next.js
+
+Mục tiêu:
+- code sạch
+- đồng bộ trong team
+- dễ review
+- dễ maintain
+- tránh anti-pattern
+
+Hãy trình bày thành bộ quy tắc rõ ràng, thực tế, có thể áp dụng ngay.

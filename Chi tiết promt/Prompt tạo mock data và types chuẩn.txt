@@ -1,0 +1,22 @@
+Hãy thiết kế hệ thống types và mock data cho website bán quần áo.
+
+Cần các entities:
+- Product
+- ProductVariant
+- ProductImage
+- Category
+- Collection
+- CartItem
+- WishlistItem
+- User
+- Address
+- Order
+- NavigationItem
+- FilterOption
+
+Yêu cầu:
+- types rõ ràng, sát thực tế ecommerce
+- có thể scale lên khi tích hợp backend
+- mock data hợp lý, không sơ sài
+- tách file theo domain
+- tránh nhồi hết vào 1 file

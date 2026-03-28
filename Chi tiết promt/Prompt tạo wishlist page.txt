@@ -1,0 +1,10 @@
+Hãy tạo trang Wishlist cho website bán quần áo.
+
+Yêu cầu:
+- hiển thị danh sách sản phẩm đã lưu
+- có thể remove item
+- có nút add to cart
+- empty state đẹp
+- tái sử dụng ProductCard hoặc WishlistItem hợp lý
+- responsive tốt
+- code rõ ràng, production-ready

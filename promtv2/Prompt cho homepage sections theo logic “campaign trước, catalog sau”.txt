@@ -1,0 +1,18 @@
+Hãy thiết kế thứ tự section homepage cho một website thời trang bán hàng mạnh theo campaign.
+
+Ưu tiên:
+- campaign chính trước
+- collection/category entry points tiếp theo
+- sau đó mới đến các dải sản phẩm
+- cuối trang là trust, service, support, newsletter
+
+Hãy đề xuất thứ tự section tối ưu conversion cho:
+- desktop
+- mobile
+
+Sau đó tạo code cho homepage theo thứ tự đó.
+
+Lưu ý:
+- không làm homepage kiểu editorial magazine
+- không quá nhiều khoảng trắng vô ích
+- phải giữ nhịp đọc nhanh, dễ scan, dễ click

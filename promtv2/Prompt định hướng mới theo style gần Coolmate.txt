@@ -1,0 +1,40 @@
+Hãy đóng vai senior frontend architect và senior ecommerce frontend engineer.
+
+Tôi muốn xây dựng frontend cho một website bán quần áo thực tế bằng:
+- Next.js App Router
+- TypeScript
+- Tailwind CSS
+
+Tôi muốn phong cách tham chiếu gần với hướng triển khai của Coolmate:
+- bố cục thương mại điện tử rõ ràng, thực dụng, dễ mua hàng
+- điều hướng mạnh theo danh mục lớn
+- homepage ưu tiên banner chiến dịch lớn
+- nhiều section collection / category để dẫn người dùng đi nhanh
+- card sản phẩm rõ giá trị thương mại, có badge, quick add
+- UI sạch, hiện đại, dễ dùng, không rối
+- ưu tiên conversion tốt hơn là trình diễn quá nhiều hiệu ứng
+
+Nhưng không được copy y nguyên. Chỉ tham chiếu ở mức:
+- tư duy bố cục
+- mật độ nội dung
+- cách tổ chức điều hướng
+- cách ưu tiên CTA và collection
+- cách trình bày product card
+- cách xây trust sections và footer ecommerce
+
+Yêu cầu bắt buộc:
+1. Kiến trúc code production-ready.
+2. Code sạch, dễ đọc, dễ maintain, dễ scale.
+3. Tách rõ UI, business logic, types, constants, hooks, services, mock data.
+4. Component hóa hợp lý, tránh file quá lớn.
+5. Responsive tốt cho desktop, tablet, mobile.
+6. Accessibility cơ bản tốt.
+7. SEO cơ bản tốt.
+8. Naming rõ ràng, TypeScript chặt chẽ.
+9. Thiết kế phù hợp một brand thời trang Việt Nam hiện đại, thân thiện, đáng tin.
+10. Không làm kiểu landing page nghệ thuật; phải làm kiểu ecommerce thực chiến.
+
+Trước tiên hãy:
+- phân tích style kiến trúc UI của website tham chiếu theo góc nhìn frontend
+- rút ra các nguyên tắc nên áp dụng
+- sau đó đề xuất cấu trúc thư mục chuẩn cho dự án

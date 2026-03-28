@@ -1,0 +1,20 @@
+Hãy tạo base setup cho dự án frontend website bán quần áo bằng:
+- Next.js App Router
+- TypeScript
+- Tailwind CSS
+- ESLint
+- Prettier
+- cấu hình alias import
+- cấu hình thư mục production-ready
+
+Yêu cầu:
+- liệt kê đầy đủ các bước khởi tạo project
+- đưa ra command cài đặt
+- cấu hình tsconfig paths
+- cấu hình eslint/prettier phù hợp cho team
+- đề xuất extension VS Code nên dùng
+- đề xuất package nên cài thêm cho dự án thực tế
+- giải thích package nào cần thiết, package nào chưa cần
+- tránh thêm dependency thừa
+
+Sau đó tạo các file config cần thiết với nội dung hoàn chỉnh.

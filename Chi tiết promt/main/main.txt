@@ -1,0 +1,76 @@
+Hãy đóng vai senior frontend architect và senior ecommerce frontend engineer.
+
+Tôi muốn xây dựng frontend cho một website bán quần áo thực tế bằng Next.js App Router + TypeScript + Tailwind CSS.
+
+Mục tiêu bắt buộc:
+- production-ready
+- clean code
+- cấu trúc rõ ràng
+- dễ maintain
+- dễ scale
+- dễ đọc
+- reusable components
+- responsive đầy đủ
+- accessibility tốt
+- SEO cơ bản tốt
+- performance hợp lý
+
+Yêu cầu bắt buộc:
+1. Thiết kế cấu trúc thư mục chuẩn cho dự án thực tế.
+2. Tách rõ app, components, features, hooks, services, types, constants, utils, mock data.
+3. Đặt tên file, component, function, type rõ ràng, chuyên nghiệp.
+4. Không viết code demo sơ sài, không bỏ sót import, type, file path.
+5. Không nhồi logic vào page component.
+6. Component phải chia nhỏ hợp lý, dễ tái sử dụng.
+7. Business logic cần tách khỏi UI.
+8. Dùng TypeScript chặt chẽ.
+9. UI hiện đại, phù hợp website thời trang.
+10. Mọi phần sinh ra phải nhất quán toàn codebase.
+
+Website gồm các phần:
+- Home
+- Product listing
+- Product detail
+- Search
+- Category
+- Wishlist
+- Cart
+- Checkout
+- Auth
+- User account
+- Header / Footer / Navigation
+
+Khi trả lời:
+- trước hết hãy đề xuất cấu trúc thư mục hoàn chỉnh
+- sau đó đề xuất coding conventions
+- sau đó liệt kê các module nên làm theo thứ tự ưu tiên
+- trình bày theo hướng dự án doanh nghiệp nhỏ đến vừa
+- không làm theo kiểu tutorial
+
+
+
+
+Dựa trên định hướng trên, hãy tạo cấu trúc thư mục hoàn chỉnh cho dự án frontend ecommerce bán quần áo bằng Next.js App Router + TypeScript + Tailwind CSS.
+
+Yêu cầu:
+- hiển thị full cây thư mục
+- giải thích ngắn gọn vai trò từng thư mục chính
+- đề xuất convention đặt tên
+- đề xuất cách chia shared components và feature components
+- đề xuất nơi đặt types, constants, mock data, services, hooks, utils
+- tối ưu cho maintainability và scalability
+
+
+Bây giờ hãy khởi tạo base project code cho dự án này.
+
+Yêu cầu:
+- tạo danh sách package cần dùng
+- giải thích package nào thật sự cần
+- tạo file config cần thiết
+- đề xuất alias import
+- cấu hình eslint + prettier
+- tạo app layout cơ bản
+- tạo thư mục shared foundation ban đầu
+- tạo design tokens cơ bản
+- mọi file phải có path rõ ràng
+- code phải đầy đủ và nhất quán

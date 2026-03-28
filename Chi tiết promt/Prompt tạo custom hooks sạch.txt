@@ -1,0 +1,17 @@
+Hãy tạo các custom hooks cần thiết cho frontend ecommerce bán quần áo.
+
+Ví dụ:
+- useDisclosure
+- useProductFilters
+- useCartSummary
+- useSelectedVariant
+- usePagination
+- useDebounce
+
+Yêu cầu:
+- hook tách biệt khỏi UI
+- API của hook rõ ràng
+- dễ tái sử dụng
+- TypeScript tốt
+- tránh over-engineering
+- production-ready

@@ -1,0 +1,27 @@
+Hãy xây dựng design system cơ bản cho website bán quần áo hiện đại dùng Tailwind CSS.
+
+Yêu cầu:
+- xác định color palette phù hợp ecommerce thời trang
+- typography scale
+- spacing scale
+- border radius
+- shadow
+- container width
+- breakpoint strategy
+- button variants
+- badge variants
+- input styles
+- card styles
+- section spacing
+- trạng thái hover / active / disabled / loading
+
+Mục tiêu:
+- giao diện sạch, cao cấp, hiện đại
+- dễ tái sử dụng
+- đồng bộ toàn site
+
+Hãy:
+1. đề xuất design tokens
+2. đề xuất cách map tokens vào Tailwind
+3. tạo file constants/theme nếu cần
+4. tạo guideline ngắn để dùng thống nhất trong toàn dự án

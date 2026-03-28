@@ -1,0 +1,23 @@
+Hãy tạo trang Cart cho website bán quần áo theo hướng production-ready.
+
+Yêu cầu:
+- danh sách sản phẩm trong giỏ
+- update quantity
+- remove item
+- price summary
+- subtotal
+- estimated shipping
+- discount placeholder
+- total
+- empty cart state
+- CTA tiếp tục mua sắm và checkout
+
+Yêu cầu kỹ thuật:
+- component hóa rõ ràng
+- mock cart state
+- types rõ ràng
+- utility format currency
+- responsive tốt
+- code dễ thay bằng Zustand / Redux / Context sau này
+
+Hãy tạo code sạch, tách CartItem, CartSummary, CartEmptyState hợp lý.

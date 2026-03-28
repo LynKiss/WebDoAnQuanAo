@@ -1,0 +1,15 @@
+Khi trả lời, không được:
+- tạo code minh họa sơ sài
+- bỏ qua import
+- bỏ qua type
+- bỏ qua file path
+- tạo component không dùng được
+- dùng tên file và tên import không khớp
+- viết TODO thay cho code chính
+- nhét quá nhiều logic vào một file
+
+Phải:
+- tạo code đầy đủ, chạy được
+- nhất quán giữa các file
+- đúng chuẩn dự án thực tế
+- rõ ràng và dễ maintain

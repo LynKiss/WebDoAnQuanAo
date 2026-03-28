@@ -1,0 +1,26 @@
+Hãy tạo trang Product Listing cho website bán quần áo.
+
+Yêu cầu tính năng:
+- grid sản phẩm
+- filter sidebar
+- sort dropdown
+- filter theo category, gender, size, color, price range
+- breadcrumb
+- product count
+- empty state
+- responsive: desktop có sidebar, mobile có drawer filter
+- code sạch và dễ scale
+
+Yêu cầu kỹ thuật:
+- tách rõ FilterPanel, SortBar, ProductGrid, ProductToolbar
+- dùng mock data
+- tách types, constants, filter config
+- business logic lọc/sắp xếp nên tách khỏi UI
+- không nhồi toàn bộ logic vào page component
+- production-ready
+
+Hãy tạo:
+- cấu trúc file
+- code từng phần
+- mock data mẫu thực tế
+- custom hooks hoặc utility để xử lý filter/sort

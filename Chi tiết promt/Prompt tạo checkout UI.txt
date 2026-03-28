@@ -1,0 +1,25 @@
+Hãy tạo checkout UI frontend cho website bán quần áo.
+
+Các phần:
+- shipping information form
+- delivery method
+- payment method UI
+- order summary
+- promo code input
+- place order button
+
+Yêu cầu:
+- chỉ làm frontend UI và form structure
+- validation có thể dùng zod + react-hook-form nếu phù hợp
+- code rõ ràng, chuẩn thực tế
+- chia component hợp lý
+- responsive tốt
+- accessibility tốt
+- dễ tích hợp backend sau này
+
+Hãy:
+- đề xuất cấu trúc file
+- tạo form types
+- tạo validation schema
+- tạo các reusable form components nếu cần
+- code sạch, không rối

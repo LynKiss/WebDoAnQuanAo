@@ -1,0 +1,16 @@
+Hãy review và tối ưu performance cho frontend website bán quần áo dùng Next.js + Tailwind.
+
+Tập trung vào:
+- chia server/client component hợp lý
+- tối ưu image
+- tránh re-render không cần thiết
+- dynamic import nếu phù hợp
+- tối ưu danh sách sản phẩm
+- tối ưu bundle size
+- lazy load section phù hợp
+- skeleton loading nếu cần
+
+Yêu cầu:
+- đưa ra checklist thực tế
+- chỉ rõ phần nào nên là server component, phần nào nên là client component
+- áp dụng gợi ý trực tiếp vào cấu trúc dự án

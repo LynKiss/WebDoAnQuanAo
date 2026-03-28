@@ -1,0 +1,24 @@
+Hãy tạo component ProductCard production-ready cho website bán quần áo.
+
+Yêu cầu:
+- hiển thị ảnh sản phẩm
+- tên sản phẩm
+- giá gốc
+- giá giảm nếu có
+- badge sale / new
+- rating nếu có
+- màu sắc có sẵn
+- hover effect tinh tế
+- nút quick add hoặc wishlist nếu phù hợp
+- responsive tốt
+- accessibility tốt
+- code sạch, tách helper nếu cần
+
+Yêu cầu kỹ thuật:
+- dùng TypeScript rõ ràng
+- props type đầy đủ
+- tránh logic rối trong JSX
+- xử lý trường hợp thiếu data
+- có thể tái sử dụng ở nhiều section khác nhau
+
+Hãy tạo đầy đủ file component, types liên quan, helper format giá nếu cần.

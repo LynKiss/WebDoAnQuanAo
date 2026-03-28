@@ -1,0 +1,16 @@
+Hãy tạo giao diện Search cho website bán quần áo.
+
+Yêu cầu:
+- search input lớn, rõ
+- hiển thị kết quả dạng grid
+- có recent searches hoặc suggested keywords nếu hợp lý
+- empty state
+- responsive tốt
+- code sạch
+- dễ tích hợp API search thật sau này
+
+Tách rõ:
+- SearchBar
+- SearchResults
+- SearchEmptyState
+- SearchSuggestions

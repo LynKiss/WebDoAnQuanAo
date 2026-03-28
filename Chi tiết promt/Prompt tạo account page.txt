@@ -1,0 +1,17 @@
+Hãy tạo frontend cho trang User Account của website bán quần áo.
+
+Các section:
+- profile overview
+- order history
+- saved addresses
+- wishlist shortcut
+- logout action UI
+
+Yêu cầu:
+- layout rõ ràng
+- sidebar account navigation
+- mobile responsive
+- mock data
+- code sạch
+- tách component theo section
+- dễ mở rộng thêm tab hoặc module mới sau này

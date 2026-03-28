@@ -1,0 +1,30 @@
+Hãy tạo Footer cho website bán quần áo theo hướng ecommerce đáng tin cậy.
+
+Footer cần có:
+- hotline
+- email hỗ trợ
+- social links
+- chính sách đổi trả
+- chính sách giao hàng
+- FAQs
+- hướng dẫn chọn size
+- giới thiệu thương hiệu
+- tuyển dụng hoặc thông tin công ty
+- địa chỉ liên hệ
+- copyright
+
+Yêu cầu:
+- cấu trúc thông tin rõ ràng
+- desktop nhiều cột, mobile dễ đọc
+- semantic tốt
+- accessibility cơ bản tốt
+- code sạch
+- data tách riêng khỏi UI
+
+Hãy tạo:
+- types
+- mock footer data
+- FooterTopSupport
+- FooterLinks
+- FooterCompanyInfo
+- FooterBottom

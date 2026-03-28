@@ -1,0 +1,23 @@
+Hãy review đoạn code frontend dưới đây như một senior frontend engineer trong dự án ecommerce production.
+
+Mục tiêu review:
+- clean code
+- maintainability
+- readability
+- reusability
+- separation of concerns
+- TypeScript correctness
+- Tailwind class organization
+- component boundaries
+- scalability
+
+Yêu cầu:
+1. chỉ ra vấn đề cụ thể
+2. giải thích vì sao đó là vấn đề
+3. refactor lại code theo hướng chuyên nghiệp hơn
+4. không chỉ góp ý chung chung
+5. giữ logic đúng
+6. tránh over-engineering
+
+Đây là code:
+[paste code here]

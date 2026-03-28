@@ -1,0 +1,30 @@
+Hãy tạo layout tổng thể cho website bán quần áo với Next.js App Router.
+
+Yêu cầu:
+- tạo MainLayout production-ready
+- gồm Header, Navbar, Announcement bar, Footer
+- hỗ trợ responsive tốt
+- sticky header hợp lý
+- mobile menu rõ ràng
+- semantic HTML đúng
+- accessibility tốt
+- code tách nhỏ thành component hợp lý
+- không hard-code lộn xộn trong một file
+
+Cần các component:
+- AnnouncementBar
+- Header
+- DesktopNavigation
+- MobileNavigation
+- SearchTrigger
+- CartTrigger
+- WishlistTrigger
+- UserMenu
+- Footer
+- NewsletterSection
+
+Hãy tạo:
+- cấu trúc file
+- code đầy đủ từng file
+- mock navigation data
+- giải thích ngắn gọn cách chia component

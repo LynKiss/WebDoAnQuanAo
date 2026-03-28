@@ -1,0 +1,32 @@
+Hãy tạo trang Product Detail production-ready cho website bán quần áo.
+
+Gồm:
+- gallery ảnh sản phẩm
+- tên sản phẩm
+- giá
+- giảm giá
+- mô tả ngắn
+- chọn size
+- chọn màu
+- số lượng
+- add to cart
+- add to wishlist
+- thông tin chất liệu / vận chuyển / đổi trả
+- mô tả chi tiết
+- related products
+
+Yêu cầu:
+- UI rõ ràng, hiện đại
+- responsive hoàn chỉnh
+- component hóa tốt
+- tách logic chọn variant riêng
+- state rõ ràng, dễ maintain
+- dùng mock data trước
+- accessibility tốt
+- chuẩn cho nâng cấp tích hợp API sau này
+
+Hãy tạo:
+- cấu trúc file
+- code đầy đủ
+- types sản phẩm, biến thể, size, color
+- helper xử lý giá và variant selection

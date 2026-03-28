@@ -1,0 +1,49 @@
+Tôi đang xây dựng frontend cho một website bán quần áo thực tế bằng Next.js App Router + TypeScript + Tailwind CSS.
+
+Tôi muốn tham chiếu tư duy tổ chức frontend từ các website ecommerce thời trang thực chiến như Coolmate:
+- điều hướng danh mục mạnh
+- homepage nhiều campaign banner
+- category / collection entry points rõ ràng
+- product card rõ tính thương mại
+- trust & service sections mạnh
+- footer đầy đủ thông tin hỗ trợ
+
+Nhưng không được copy giao diện y nguyên.
+Chỉ học:
+- information architecture
+- page composition
+- conversion-oriented layout
+- reusable ecommerce components
+- module organization
+
+Tiêu chuẩn bắt buộc:
+- production-ready
+- clean code
+- maintainable
+- scalable
+- reusable
+- responsive
+- accessibility tốt
+- SEO cơ bản tốt
+- TypeScript chặt chẽ
+- file structure chuẩn
+- naming rõ ràng
+- separation of concerns tốt
+
+Khi tạo code:
+1. luôn ghi rõ file path
+2. luôn giữ import/export nhất quán
+3. luôn tách logic khỏi UI khi hợp lý
+4. luôn tách mock data / constants / types / services / hooks
+5. không viết code tutorial-style
+6. không tạo file quá lớn
+7. nếu component dài, tự tách subcomponents
+8. nếu section có thể tái sử dụng, hãy reusable hóa
+9. nếu dữ liệu là mock, hãy tổ chức như sẵn sàng thay bằng API thật
+10. ưu tiên code dễ review trong team
+
+Bắt đầu bằng:
+- phân tích style kiến trúc của mẫu tham chiếu
+- đề xuất cấu trúc thư mục
+- đề xuất coding conventions
+- liệt kê roadmap build module theo thứ tự tốt nhất

@@ -1,0 +1,35 @@
+Tôi chỉ muốn tham chiếu tư duy layout và ecommerce structure từ website mẫu, không copy giao diện y nguyên.
+
+Hãy đề xuất visual direction mới cho brand của tôi theo các tiêu chí:
+- hiện đại
+- sạch
+- tối giản
+- đáng tin
+- phù hợp thời trang hằng ngày
+- thân thiện với người dùng Việt Nam
+
+Giữ lại các nguyên tắc:
+- navigation rõ
+- campaign banner mạnh
+- category entry points rõ
+- product card thiên về conversion
+- trust sections đủ mạnh
+
+Nhưng hãy đổi:
+- màu sắc
+- typography
+- spacing rhythm
+- card style
+- button style
+- section composition
+
+Hãy đề xuất:
+1. color system
+2. typography system
+3. spacing system
+4. border radius & shadow
+5. button variants
+6. card variants
+7. overall visual tone
+
+Mục tiêu là “học tư duy triển khai”, không “bắt chước giao diện”.

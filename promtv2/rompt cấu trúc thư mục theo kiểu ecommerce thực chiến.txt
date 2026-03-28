@@ -1,0 +1,40 @@
+Dựa trên định hướng của một website ecommerce thời trang có:
+- mega menu / navigation mạnh
+- homepage nhiều campaign banner
+- nhiều collection entry points
+- product card ưu tiên quick add
+- trust and service sections rõ ràng
+
+Hãy thiết kế cấu trúc thư mục chuẩn cho dự án frontend Next.js App Router + TypeScript + Tailwind CSS.
+
+Yêu cầu:
+- production-ready
+- phù hợp team dev nhỏ đến vừa
+- dễ scale
+- dễ maintain
+- tách rõ shared UI, feature modules, app routes, services, hooks, types, constants, mock data
+
+Các module chính phải có:
+- home
+- category
+- collection
+- product listing
+- product detail
+- cart
+- checkout
+- account
+- auth
+- search
+- wishlist
+- header
+- mega menu
+- mobile navigation
+- footer
+- promotion banner
+- trust/service sections
+
+Hãy:
+- hiển thị full cây thư mục
+- giải thích vai trò từng thư mục chính
+- nêu rõ convention đặt tên file
+- nêu rõ phần nào là shared, phần nào là feature-specific

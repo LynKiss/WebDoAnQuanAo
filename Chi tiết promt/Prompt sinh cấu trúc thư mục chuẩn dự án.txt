@@ -1,0 +1,34 @@
+Hãy thiết kế cấu trúc thư mục chuẩn cho frontend ecommerce bán quần áo dùng Next.js App Router + TypeScript + Tailwind CSS.
+
+Mục tiêu:
+- production-ready
+- dễ scale
+- dễ maintain
+- tách biệt rõ domain, components, services, hooks, utils, types
+- phù hợp team làm việc thực tế
+
+Yêu cầu:
+- hiển thị full cây thư mục
+- giải thích vai trò từng thư mục chính
+- đề xuất cách tổ chức components theo feature và shared
+- đề xuất cách tổ chức app routes
+- đề xuất nơi chứa constants, mock data, api clients, validation schemas
+- đề xuất convention đặt tên file và component
+- tránh cấu trúc nhỏ lẻ khó quản lý
+
+Website gồm các module:
+- Home
+- Product listing
+- Product detail
+- Search
+- Category
+- Cart
+- Checkout
+- User account
+- Wishlist
+- Header / Footer / Navigation
+- Banner / Collection section / Product card
+- Filter / Sort / Pagination
+- Auth UI
+
+Hãy trả lời theo hướng thực tế của một codebase doanh nghiệp nhỏ đến vừa.

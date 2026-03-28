@@ -1,0 +1,16 @@
+Hãy đề xuất và triển khai SEO cơ bản cho frontend website bán quần áo với Next.js App Router.
+
+Bao gồm:
+- metadata cho homepage
+- metadata cho product listing
+- metadata cho product detail
+- Open Graph cơ bản
+- semantic headings
+- alt text cho image
+- cấu trúc URL tốt
+- JSON-LD cơ bản nếu phù hợp
+
+Yêu cầu:
+- chỉ làm mức frontend hợp lý
+- code sạch
+- dễ maintain
